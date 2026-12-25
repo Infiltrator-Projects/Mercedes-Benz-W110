@@ -14,8 +14,8 @@ In 1965 the 200 and 200 D took over from the original pair. A third model brough
 
 ## Installation
 
-1. [Download 900000110.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W110/raw/refs/heads/main/production/900000110.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900000110.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-W110/raw/refs/heads/main/production/900000110.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900000110/workshopconfig.ini`.
 
 ## Vehicles

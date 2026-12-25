@@ -23,14 +23,14 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.29400",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.29400",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.26500",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.26500",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.28500",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.28500",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.27500",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.27500",
+        "$LIGHT_FORWARD -0.69600 0.71700 2.26600",
+        "$LIGHT_FORWARD 0.69600 0.71700 2.26600",
+        "$LIGHT_BLINKER -0.79400 1.03100 1.20125",
+        "$LIGHT_BLINKER 0.79400 1.03100 1.20125",
+        "$LIGHT_BACKWARD -0.67300 0.58600 -2.26500",
+        "$LIGHT_BACKWARD 0.67300 0.58600 -2.26500",
+        "$LIGHT_BLINKER -0.74800 0.60500 -2.26200",
+        "$LIGHT_BLINKER 0.74800 0.60500 -2.26200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.33700",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 150",
@@ -58,11 +58,7 @@
         63.0,
         105.0,
         150.0
-      ],
-      "source": {
-        "main": "972aa7cfcea052b71596654a",
-        "lod1": "a6dd0eabe093297327f76bbb"
-      }
+      ]
     },
     "w110_190_police": {
       "name": "Mercedes-Benz 190 (W110) - Police",
@@ -71,14 +67,14 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.29400",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.29400",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.26500",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.26500",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.28500",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.28500",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.27500",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.27500",
+        "$LIGHT_FORWARD -0.69600 0.71700 2.26600",
+        "$LIGHT_FORWARD 0.69600 0.71700 2.26600",
+        "$LIGHT_BLINKER -0.79400 1.03100 1.20125",
+        "$LIGHT_BLINKER 0.79400 1.03100 1.20125",
+        "$LIGHT_BACKWARD -0.67300 0.58600 -2.26500",
+        "$LIGHT_BACKWARD 0.67300 0.58600 -2.26500",
+        "$LIGHT_BLINKER -0.74800 0.60500 -2.26200",
+        "$LIGHT_BLINKER 0.74800 0.60500 -2.26200",
         "$SIREN_POINT -0.46700 1.56900 -0.03500",
         "$SIREN_POINT 0.46700 1.56900 -0.03500",
         "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.33700",
@@ -104,11 +100,7 @@
         56.099,
         97.769,
         145
-      ],
-      "source": {
-        "main": "e4e844a780709105e973742a",
-        "lod1": "ed22f0a8704397d9c6f521fa"
-      }
+      ]
     },
     "w110_190_binz_ambulance": {
       "name": "Mercedes-Benz 190 (W110) - BINZ Ambulance",
@@ -117,14 +109,14 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.37900",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.37900",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.35000",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.35000",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.37000",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.37000",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.36000",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.36000",
+        "$LIGHT_FORWARD -0.69600 0.71700 2.35100",
+        "$LIGHT_FORWARD 0.69600 0.71700 2.35100",
+        "$LIGHT_BLINKER -0.79400 1.03100 1.28625",
+        "$LIGHT_BLINKER 0.79400 1.03100 1.28625",
+        "$LIGHT_BACKWARD -0.67300 0.58600 -2.35000",
+        "$LIGHT_BACKWARD 0.67300 0.58600 -2.35000",
+        "$LIGHT_BLINKER -0.74800 0.60500 -2.34700",
+        "$LIGHT_BLINKER 0.74800 0.60500 -2.34700",
         "$SIREN_POINT -0.46700 1.87200 0.05000",
         "$SIREN_POINT 0.46700 1.87200 0.05000",
         "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.42200",
@@ -150,11 +142,7 @@
         54.6,
         91.0,
         130.0
-      ],
-      "source": {
-        "main": "5befc780eeb1fc582afb3331",
-        "lod1": "e022b23d61dc03e96abff69c"
-      }
+      ]
     },
     "w110_190d": {
       "name": "Mercedes-Benz 190 D (W110)",
@@ -163,14 +151,14 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.29400",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.29400",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.26500",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.26500",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.28500",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.28500",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.27500",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.27500",
+        "$LIGHT_FORWARD -0.69600 0.71700 2.26600",
+        "$LIGHT_FORWARD 0.69600 0.71700 2.26600",
+        "$LIGHT_BLINKER -0.79400 1.03100 1.20125",
+        "$LIGHT_BLINKER 0.79400 1.03100 1.20125",
+        "$LIGHT_BACKWARD -0.67300 0.58600 -2.26500",
+        "$LIGHT_BACKWARD 0.67300 0.58600 -2.26500",
+        "$LIGHT_BLINKER -0.74800 0.60500 -2.26200",
+        "$LIGHT_BLINKER 0.74800 0.60500 -2.26200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.33700",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 125",
@@ -198,11 +186,7 @@
         52.5,
         87.5,
         125.0
-      ],
-      "source": {
-        "main": "972aa7cfcea052b71596654a",
-        "lod1": "a6dd0eabe093297327f76bbb"
-      }
+      ]
     },
     "w110_200": {
       "name": "Mercedes-Benz 200 (W110)",
@@ -211,14 +195,14 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.29400",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.29400",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.26500",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.26500",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.28500",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.28500",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.27500",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.27500",
+        "$LIGHT_FORWARD -0.69600 0.71700 2.26600",
+        "$LIGHT_FORWARD 0.69600 0.71700 2.26600",
+        "$LIGHT_BLINKER -0.69800 0.52200 2.26100",
+        "$LIGHT_BLINKER 0.69800 0.52200 2.26100",
+        "$LIGHT_BACKWARD -0.67300 0.58600 -2.26500",
+        "$LIGHT_BACKWARD 0.67300 0.58600 -2.26500",
+        "$LIGHT_BLINKER -0.74800 0.60500 -2.26200",
+        "$LIGHT_BLINKER 0.74800 0.60500 -2.26200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.33700",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 160",
@@ -246,11 +230,7 @@
         67.2,
         112.0,
         160.0
-      ],
-      "source": {
-        "main": "972aa7cfcea052b71596654a",
-        "lod1": "a6dd0eabe093297327f76bbb"
-      }
+      ]
     },
     "w110_200d": {
       "name": "Mercedes-Benz 200 D (W110)",
@@ -259,14 +239,14 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.29400",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.29400",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.26500",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.26500",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.28500",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.28500",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.27500",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.27500",
+        "$LIGHT_FORWARD -0.69600 0.71700 2.26600",
+        "$LIGHT_FORWARD 0.69600 0.71700 2.26600",
+        "$LIGHT_BLINKER -0.69800 0.52200 2.26100",
+        "$LIGHT_BLINKER 0.69800 0.52200 2.26100",
+        "$LIGHT_BACKWARD -0.67300 0.58600 -2.26500",
+        "$LIGHT_BACKWARD 0.67300 0.58600 -2.26500",
+        "$LIGHT_BLINKER -0.74800 0.60500 -2.26200",
+        "$LIGHT_BLINKER 0.74800 0.60500 -2.26200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.33700",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 130",
@@ -294,11 +274,7 @@
         54.6,
         91.0,
         130.0
-      ],
-      "source": {
-        "main": "972aa7cfcea052b71596654a",
-        "lod1": "a6dd0eabe093297327f76bbb"
-      }
+      ]
     },
     "w110_230": {
       "name": "Mercedes-Benz 230 (W110)",
@@ -307,14 +283,14 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.29400",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.29400",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.26500",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.26500",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.28500",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.28500",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.27500",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.27500",
+        "$LIGHT_FORWARD -0.69600 0.71700 2.26600",
+        "$LIGHT_FORWARD 0.69600 0.71700 2.26600",
+        "$LIGHT_BLINKER -0.69800 0.52200 2.26100",
+        "$LIGHT_BLINKER 0.69800 0.52200 2.26100",
+        "$LIGHT_BACKWARD -0.67300 0.58600 -2.26500",
+        "$LIGHT_BACKWARD 0.67300 0.58600 -2.26500",
+        "$LIGHT_BLINKER -0.74800 0.60500 -2.26200",
+        "$LIGHT_BLINKER 0.74800 0.60500 -2.26200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.33700",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 175",
@@ -342,11 +318,7 @@
         73.5,
         122.5,
         175.0
-      ],
-      "source": {
-        "main": "972aa7cfcea052b71596654a",
-        "lod1": "a6dd0eabe093297327f76bbb"
-      }
+      ]
     }
   },
   "paints": {
