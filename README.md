@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz W110 — 190, 200 & 230](previewimage.png)
 
+## History
+
+Mercedes-Benz brought the Fintail shape to its smaller saloons in 1961 with the **190 and 190 D**. From the windscreen back, the W110 shared much of its body with the larger W111. The shorter bonnet, round headlamps and small indicator lamps towards the rear of the front wings made the early four-cylinder cars easy to pick out.
+
+Sharing the passenger compartment gave a diesel taxi much the same space for its fares as a six-cylinder luxury saloon. It also gave specialist coachbuilders a useful starting point for vehicles such as the Binz ambulance represented here.
+
+In 1965 the 200 and 200 D took over from the original pair. A third model brought an unexpected change beneath the short bonnet. Mercedes-Benz fitted a 2.3-litre straight-six to create the 230, the only six-cylinder member of the W110 family. Production continued until 1968.
+
 ## Installation
 
 1. [Download 900000110.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W110/raw/refs/heads/main/production/900000110.zip).
