@@ -1,0 +1,426 @@
+{
+  "id": "900000110",
+  "repo": "Mercedes-Benz-W110",
+  "pack": "W110",
+  "series": 110,
+  "brand": "MB",
+  "mark": "W110",
+  "title": "Mercedes-Benz W110 — 190, 200 & 230",
+  "note": "Mercedes-Benz W110 — 190, 200 & 230 covers 7 configurations with in-game availability spanning 1961–1968. Individual variants retain their own years, power, speed, weight and capacity.",
+  "description": "Mercedes-Benz W110 — 190, 200 & 230 covers 7 configurations with in-game availability spanning 1961–1968. Individual variants retain their own years, power, speed, weight and capacity.",
+  "tags": [
+    "2",
+    "4"
+  ],
+  "gears": 4,
+  "rpm": 20,
+  "cylinders": 4,
+  "vehicles": {
+    "w110_190": {
+      "name": "Mercedes-Benz 190 (W110)",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 190 (W110)\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.29400",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.29400",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.26500",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.26500",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.28500",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.28500",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.27500",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.27500",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.33700",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 150",
+        "$MOVEMENT_POWER_KW 59",
+        "$MOVEMENT_EMPTY_WEIGHT 1.250",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1961 1965",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 150,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        30.0,
+        63.0,
+        105.0,
+        150.0
+      ],
+      "source": {
+        "main": "972aa7cfcea052b71596654a",
+        "lod1": "a6dd0eabe093297327f76bbb"
+      }
+    },
+    "w110_190_police": {
+      "name": "Mercedes-Benz 190 (W110) - Police",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 190 (W110) - Police\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.29400",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.29400",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.26500",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.26500",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.28500",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.28500",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.27500",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.27500",
+        "$SIREN_POINT -0.46700 1.56900 -0.03500",
+        "$SIREN_POINT 0.46700 1.56900 -0.03500",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.33700",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 145",
+        "$MOVEMENT_POWER_KW 59",
+        "$MOVEMENT_EMPTY_WEIGHT 1.300",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1961 1965",
+        "$COUNTRY 39005",
+        "$SKILL_POLICECAR 1",
+        "$FAMILY 900000110/w110_190"
+      ],
+      "count": 1,
+      "speed": 145,
+      "siren": true,
+      "paint": [
+        6
+      ],
+      "gears": [
+        21.704,
+        56.099,
+        97.769,
+        145
+      ],
+      "source": {
+        "main": "e4e844a780709105e973742a",
+        "lod1": "ed22f0a8704397d9c6f521fa"
+      }
+    },
+    "w110_190_binz_ambulance": {
+      "name": "Mercedes-Benz 190 (W110) - BINZ Ambulance",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 190 (W110) - BINZ Ambulance\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.37900",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.37900",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.35000",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.35000",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.37000",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.37000",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.36000",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.36000",
+        "$SIREN_POINT -0.46700 1.87200 0.05000",
+        "$SIREN_POINT 0.46700 1.87200 0.05000",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.42200",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 130",
+        "$MOVEMENT_POWER_KW 59",
+        "$MOVEMENT_EMPTY_WEIGHT 1.55",
+        "$RESOURCE_CAPACITY 1",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1961 1965",
+        "$COUNTRY 39005",
+        "$SKILL_AMBULANCE 1",
+        "$FAMILY 900000110/w110_190"
+      ],
+      "count": 1,
+      "speed": 130,
+      "siren": true,
+      "paint": [
+        7
+      ],
+      "gears": [
+        26.0,
+        54.6,
+        91.0,
+        130.0
+      ],
+      "source": {
+        "main": "5befc780eeb1fc582afb3331",
+        "lod1": "e022b23d61dc03e96abff69c"
+      }
+    },
+    "w110_190d": {
+      "name": "Mercedes-Benz 190 D (W110)",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 190 D (W110)\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.29400",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.29400",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.26500",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.26500",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.28500",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.28500",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.27500",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.27500",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.33700",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 125",
+        "$MOVEMENT_POWER_KW 40",
+        "$MOVEMENT_EMPTY_WEIGHT 1.300",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1961 1965",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 125,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        25.0,
+        52.5,
+        87.5,
+        125.0
+      ],
+      "source": {
+        "main": "972aa7cfcea052b71596654a",
+        "lod1": "a6dd0eabe093297327f76bbb"
+      }
+    },
+    "w110_200": {
+      "name": "Mercedes-Benz 200 (W110)",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 200 (W110)\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.29400",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.29400",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.26500",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.26500",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.28500",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.28500",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.27500",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.27500",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.33700",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 160",
+        "$MOVEMENT_POWER_KW 70",
+        "$MOVEMENT_EMPTY_WEIGHT 1.260",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1965 1968",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 160,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        32.0,
+        67.2,
+        112.0,
+        160.0
+      ],
+      "source": {
+        "main": "972aa7cfcea052b71596654a",
+        "lod1": "a6dd0eabe093297327f76bbb"
+      }
+    },
+    "w110_200d": {
+      "name": "Mercedes-Benz 200 D (W110)",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 200 D (W110)\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.29400",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.29400",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.26500",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.26500",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.28500",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.28500",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.27500",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.27500",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.33700",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 130",
+        "$MOVEMENT_POWER_KW 40",
+        "$MOVEMENT_EMPTY_WEIGHT 1.300",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1965 1968",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 130,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        26.0,
+        54.6,
+        91.0,
+        130.0
+      ],
+      "source": {
+        "main": "972aa7cfcea052b71596654a",
+        "lod1": "a6dd0eabe093297327f76bbb"
+      }
+    },
+    "w110_230": {
+      "name": "Mercedes-Benz 230 (W110)",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 230 (W110)\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.29400",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.29400",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.26500",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.26500",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.28500",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.28500",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.27500",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.27500",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.33700",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 175",
+        "$MOVEMENT_POWER_KW 88",
+        "$MOVEMENT_EMPTY_WEIGHT 1.325",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1966 1968",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 175,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        35.0,
+        73.5,
+        122.5,
+        175.0
+      ],
+      "source": {
+        "main": "972aa7cfcea052b71596654a",
+        "lod1": "a6dd0eabe093297327f76bbb"
+      }
+    }
+  },
+  "paints": {
+    "0": {
+      "rgb": "284c48",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "1": {
+      "rgb": "e4dcc7",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "2": {
+      "rgb": "8c2527",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "3": {
+      "rgb": "314764",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "4": {
+      "rgb": "9d9d94",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "5": {
+      "rgb": "313236",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "6": {
+      "rgb": "e7e8df",
+      "service": 1,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "7": {
+      "rgb": "f1e3be",
+      "service": 2,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    }
+  }
+}
